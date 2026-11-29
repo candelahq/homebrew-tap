@@ -7,8 +7,8 @@
 # This file lives in candelahq/homebrew-tap → Casks/candela-desktop.rb
 
 cask "candela-desktop" do
-  version "0.8.2"
-  sha256 "a1b5ee9a81b944e281aa77676e8befbe36670b12228c1352e769fd0ed23027fc"
+  version "0.9.1"
+  sha256 "1f165978ac930cad7236046f01dd0e59194bbc4c57710ac7157e8798685bebbf"
 
   url "https://github.com/candelahq/candela-desktop/releases/download/v#{version}/Candela-macos-arm64.dmg"
   name "Candela"
@@ -16,12 +16,11 @@ cask "candela-desktop" do
   homepage "https://github.com/candelahq/candela-desktop"
 
   # Only Apple Silicon for now (release matrix only builds arm64).
-  # Intel Macs are not supported for the desktop app.
+  # Intel Macs can run via Rosetta 2.
   depends_on arch: :arm64
+
   # Once the `candela` CLI formula is published (via GoReleaser),
   # users can install it separately: brew install candelahq/tap/candela
-
-  depends_on :macos
 
   app "Candela.app"
 
