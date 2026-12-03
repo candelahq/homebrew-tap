@@ -7,8 +7,8 @@
 # This file lives in candelahq/homebrew-tap → Casks/candela-desktop.rb
 
 cask "candela-desktop" do
-  version "0.9.1"
-  sha256 "1f165978ac930cad7236046f01dd0e59194bbc4c57710ac7157e8798685bebbf"
+  version "0.9.2"
+  sha256 "f5d3cd193f2a59dc7600d77529c31f566d3d3d81730804415443e3e35a9b4273"
 
   url "https://github.com/candelahq/candela-desktop/releases/download/v#{version}/Candela-macos-arm64.dmg"
   name "Candela"
